@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ved Prakash — Founder, Builder, Operator</title>
+<meta name="description" content="Ved Prakash — founder building AI-native products and decentralized platforms. Botric, IOTRIC, BitChute." />
+<meta name="author" content="Ved Prakash" />
+<meta name="keywords" content="Ved Prakash, AI products, Web3, decentralized platforms, founder, CEO, Botric, IOTRIC, BitChute, product strategy, AI agents, blockchain" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Ved Prakash — Founder, Builder, Operator" />
+<meta property="og:description" content="Founder building AI-native products and decentralized platforms. Operating at the intersection of product strategy, applied AI, and Web3 infrastructure." />
+<meta property="og:url" content="https://vedprakash.com" />
+<meta property="og:site_name" content="Ved Prakash" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter Card Meta Tags -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@thevedp" />
+<meta name="twitter:creator" content="@thevedp" />
+<meta name="twitter:title" content="Ved Prakash — Founder, Builder, Operator" />
+<meta name="twitter:description" content="Founder building AI-native products and decentralized platforms. Operating at the intersection of product strategy, applied AI, and Web3 infrastructure." />
+
+<!-- Additional SEO Meta Tags -->
+<meta name="theme-color" content="#D1381A" />
+<meta name="msapplication-TileColor" content="#EFE8DA" />
+<link rel="canonical" href="https://vedprakash.com" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --paper: #EFE8DA;
+    --paper-deep: #E6DECB;
+    --ink: #16120D;
+    --ink-soft: #3A332B;
+    --muted: #8A8173;
+    --accent: #D1381A;
+    --accent-dark: #A82B12;
+    --blue: #1E2FBB;
+    --rule: #16120D;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Paper grain texture */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.08 0 0 0 0 0.07 0 0 0 0 0.05 0 0 0 0.18 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    opacity: 0.5;
+    mix-blend-mode: multiply;
+  }
+
+  .wrap {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ====== HEADER ====== */
+  header.nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    mix-blend-mode: multiply;
+    transition: background 0.3s ease, backdrop-filter 0.3s ease;
+  }
+  header.nav.scrolled {
+    background: rgba(239, 232, 218, 0.85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(22, 18, 13, 0.08);
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+  }
+  .nav-logo-mark {
+    width: 10px; height: 10px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.85); }
+  }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a {
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 0; height: 1px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+  }
+  .nav-links a:hover::after { width: 100%; }
+
+  /* ====== HERO ====== */
+  .hero {
+    min-height: 100vh;
+    padding: 140px 0 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .hero-top-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--ink);
+    margin-bottom: 60px;
+  }
+  .hero-top-strip .label { color: var(--muted); display: block; margin-bottom: 4px; font-size: 10px; }
+  .hero-top-strip .val { color: var(--ink); font-weight: 500; }
+
+  .hero-display {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 400;
+    font-size: clamp(56px, 9.5vw, 150px);
+    line-height: 0.92;
+    letter-spacing: -0.04em;
+    color: var(--ink);
+    margin-bottom: 50px;
+    max-width: 16ch;
+  }
+  .hero-display .italic {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--accent);
+  }
+  .hero-display .underline-word {
+    position: relative;
+    display: inline-block;
+  }
+  .hero-display .underline-word::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 0.08em;
+    height: 3px;
+    background: var(--accent);
+  }
+
+  .hero-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    align-items: end;
+    padding-top: 40px;
+    border-top: 1px solid var(--ink);
+  }
+  .hero-bio {
+    font-family: 'Instrument Serif', serif;
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--ink-soft);
+    max-width: 42ch;
+    grid-column: span 2;
+  }
+  .hero-bio em { color: var(--ink); font-style: italic; }
+  .hero-index {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: right;
+  }
+  .hero-index .line {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border-bottom: 1px dotted rgba(22, 18, 13, 0.3);
+  }
+  .hero-index .line a {
+    color: var(--ink);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .hero-index .line a:hover { color: var(--accent); }
+  .hero-index .num { color: var(--muted); }
+
+  /* ====== SECTION HEADERS ====== */
+  .section {
+    padding: 120px 0;
+    position: relative;
+  }
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .section-label::before {
+    content: "";
+    width: 32px; height: 1px;
+    background: var(--accent);
+  }
+  .section-title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 400;
+    font-size: clamp(42px, 6vw, 96px);
+    line-height: 0.96;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+  }
+  .section-title .italic {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    color: var(--accent);
+  }
+  .section-intro {
+    font-family: 'Instrument Serif', serif;
+    font-size: 24px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    max-width: 60ch;
+    margin-bottom: 80px;
+  }
+
+  /* ====== VENTURES ====== */
+  .ventures {
+    display: grid;
+    gap: 0;
+    border-top: 1px solid var(--ink);
+  }
+  .venture {
+    display: grid;
+    grid-template-columns: 80px 1fr 2fr 1fr;
+    gap: 40px;
+    padding: 48px 0;
+    border-bottom: 1px solid var(--ink);
+    align-items: start;
+    position: relative;
+    cursor: default;
+    transition: padding 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .venture::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0;
+    width: 0; height: 100%;
+    background: var(--accent);
+    opacity: 0.04;
+    transition: width 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    pointer-events: none;
+  }
+  .venture:hover::before { width: 100%; }
+  .venture:hover { padding-left: 20px; padding-right: 20px; }
+  .v-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.05em;
+    padding-top: 8px;
+  }
+  .v-name {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 500;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .v-role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .v-desc {
+    font-family: 'Manrope', sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    max-width: 52ch;
+  }
+  .v-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink);
+    text-align: right;
+  }
+  .v-meta-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    border-bottom: 1px dotted rgba(22, 18, 13, 0.25);
+  }
+  .v-meta-row .k { color: var(--muted); }
+  .v-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 16px;
+  }
+  .v-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    color: var(--ink);
+    background: transparent;
+    transition: all 0.2s;
+  }
+  .venture:hover .v-tag {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  /* ====== CAPABILITIES ====== */
+  .capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--ink);
+    border-left: 1px solid var(--ink);
+  }
+  .cap {
+    padding: 40px 32px;
+    border-right: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    background: transparent;
+    transition: background 0.3s;
+    position: relative;
+  }
+  .cap:hover { background: var(--paper-deep); }
+  .cap-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 24px;
+  }
+  .cap-title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 500;
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .cap-title em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--accent);
+  }
+  .cap-desc {
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+
+  /* ====== SELECTED WORK ====== */
+  .work-list {
+    border-top: 1px solid var(--ink);
+  }
+  .work-item {
+    display: grid;
+    grid-template-columns: 60px 3fr 2fr 1fr 20px;
+    gap: 32px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--ink);
+    align-items: baseline;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    transition: padding 0.3s ease;
+  }
+  .work-item:hover { padding-left: 16px; }
+  .work-item .w-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+  .work-item .w-title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 400;
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    transition: color 0.2s;
+  }
+  .work-item:hover .w-title { color: var(--accent); }
+  .work-item .w-title em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+  }
+  .work-item .w-desc {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  .work-item .w-year {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+    text-align: right;
+    text-transform: uppercase;
+  }
+  .work-item .w-arrow {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--muted);
+    transition: transform 0.2s, color 0.2s;
+  }
+  .work-item:hover .w-arrow {
+    color: var(--accent);
+    transform: translateX(4px);
+  }
+
+  /* ====== PRINCIPLES ====== */
+  .principles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .principle-block {
+    border-top: 1px solid var(--ink);
+    padding-top: 24px;
+    margin-bottom: 40px;
+  }
+  .principle-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .principle-title {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 500;
+    font-size: 32px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .principle-title em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    color: var(--accent);
+  }
+  .principle-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+
+  /* ====== MARQUEE ====== */
+  .marquee {
+    overflow: hidden;
+    padding: 24px 0;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    margin: 120px 0 0;
+    background: var(--paper-deep);
+  }
+  .marquee-track {
+    display: flex;
+    gap: 48px;
+    animation: scroll 40s linear infinite;
+    white-space: nowrap;
+    width: fit-content;
+  }
+  @keyframes scroll {
+    to { transform: translateX(-50%); }
+  }
+  .marquee-item {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 400;
+    font-size: 32px;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 48px;
+  }
+  .marquee-item::after {
+    content: "✶";
+    color: var(--accent);
+    font-size: 20px;
+  }
+  .marquee-item em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  /* ====== CONTACT / FOOTER ====== */
+  .contact {
+    padding: 140px 0 60px;
+    position: relative;
+  }
+  .contact-headline {
+    font-family: 'Fraunces', serif;
+    font-variation-settings: "opsz" 144, "wght" 400;
+    font-size: clamp(64px, 12vw, 200px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    margin-bottom: 60px;
+  }
+  .contact-headline em {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    color: var(--accent);
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding-top: 40px;
+    border-top: 1px solid var(--ink);
+    margin-bottom: 80px;
+  }
+  .contact-col {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  .contact-col .label {
+    color: var(--muted);
+    margin-bottom: 16px;
+    font-size: 10px;
+  }
+  .contact-col a, .contact-col .val {
+    display: block;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 4px 0;
+    transition: color 0.2s, transform 0.2s;
+  }
+  .contact-col a:hover {
+    color: var(--accent);
+    transform: translateX(4px);
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    border-top: 1px solid var(--ink);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-delay-1 { transition-delay: 0.08s; }
+  .reveal-delay-2 { transition-delay: 0.16s; }
+  .reveal-delay-3 { transition-delay: 0.24s; }
+  .reveal-delay-4 { transition-delay: 0.32s; }
+
+  /* ====== RESPONSIVE ====== */
+  @media (max-width: 900px) {
+    .wrap { padding: 0 24px; }
+    header.nav { padding: 14px 24px; }
+    .nav-links { gap: 18px; }
+    .hero { padding: 120px 0 60px; }
+    .hero-top-strip { grid-template-columns: 1fr; gap: 12px; }
+    .hero-bottom { grid-template-columns: 1fr; gap: 24px; }
+    .hero-bio { grid-column: span 1; }
+    .hero-index { text-align: left; }
+    .section { padding: 80px 0; }
+    .venture {
+      grid-template-columns: 40px 1fr;
+      gap: 16px;
+    }
+    .v-desc, .v-meta { grid-column: 2; }
+    .v-meta { text-align: left; margin-top: 16px; }
+    .capabilities-grid { grid-template-columns: 1fr; }
+    .work-item {
+      grid-template-columns: 32px 1fr 24px;
+      gap: 12px;
+      row-gap: 8px;
+    }
+    .work-item .w-desc, .work-item .w-year { grid-column: 1 / -1; padding-left: 44px; text-align: left; }
+    .principles { grid-template-columns: 1fr; gap: 0; }
+    .contact-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .marquee-item { font-size: 22px; }
+  }
+
+  @media (max-width: 560px) {
+    header.nav .nav-links a:nth-child(n+3) { display: none; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 12px; align-items: flex-start; }
+  }
+
+  ::selection { background: var(--accent); color: var(--paper); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="nav-logo-mark"></span>
+    <span>Ved Prakash</span>
+  </div>
+  <nav class="nav-links">
+    <a href="#ventures">Ventures</a>
+    <a href="#capabilities">Focus</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-top-strip reveal in">
+      <div>
+        <span class="label">Social</span>
+        <span class="val"> <a href="https://www.linkedin.com/in/prakashved04/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Linkedin</a> · <a href="https://x.com/thevedp" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">X</a> · <a href="https://github.com/vped" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Github</a></span>
+      </div>
+      <div>
+        <span class="label">Currently</span>
+        <span class="val"> IOTRIC · BOTRIC</span>
+      </div>
+      <div style="text-align:right">
+        <span class="label">Status</span>
+        <span class="val" style="color: var(--accent)">● Taking on select work</span>
+      </div>
+    </div>
+
+    <h1 class="hero-display reveal reveal-delay-1 in">
+      Founder building <span class="italic">AI-native</span> products &amp; <span class="underline-word">decentralized</span> platforms.
+    </h1>
+
+    <div class="hero-bottom">
+      <p class="hero-bio reveal reveal-delay-2 in">
+        I operate at the intersection of <em>product strategy</em>, applied AI, and Web3 infrastructure — founding companies, shipping software, and scaling cross-border teams across four countries.
+      </p>
+      <div class="hero-index reveal reveal-delay-3 in">
+        <div class="line"><span class="num">01 —</span> <a href="#ventures">Ventures</a></div>
+        <div class="line"><span class="num">02 —</span> <a href="#capabilities">Focus Areas</a></div>
+        <div class="line"><span class="num">03 —</span> <a href="#work">Selected Work</a></div>
+        <div class="line"><span class="num">04 —</span> <a href="#contact">Contact</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VENTURES -->
+  <section class="section" id="ventures">
+    <div class="section-label reveal">Index 01 / Ventures</div>
+    <h2 class="section-title reveal">Three companies, <span class="italic">one operating thesis.</span></h2>
+    <p class="section-intro reveal">Software that makes distribution obvious, infrastructure that makes ownership real, and services that make shipping predictable.</p>
+
+    <div class="ventures">
+
+
+
+      <!-- IOTRIC -->
+      <article class="venture reveal">
+        <div class="v-num">02 / Services</div>
+        <div>
+          <h3 class="v-name">IOTRIC</h3>
+          <div class="v-role">Founder</div>
+          <div class="v-tags">
+            <span class="v-tag">IT Services</span>
+            <span class="v-tag">Web3</span>
+            <span class="v-tag">AI Integration</span>
+            <span class="v-tag">Cross-border</span>
+          </div>
+        </div>
+        <p class="v-desc">
+          IT services and consulting firm with offices across <strong>India, USA, UK, and Slovakia</strong>. Focused on AI integration, Web3 infrastructure, and custom software delivery for global clients. Currently executing a ground-up redesign — hybrid traditional + AI concierge architecture on Next.js 15, Tailwind v4, Framer Motion, and the Claude API.
+        </p>
+        <div class="v-meta">
+          <div class="v-meta-row"><span class="k">Founded</span><span>2018</span></div>
+          <div class="v-meta-row"><span class="k">Offices</span><span>2</span></div>
+          <div class="v-meta-row"><span class="k">Site</span><span>iotric.com</span></div>
+        </div>
+      </article>
+
+      <!-- Botric -->
+      <article class="venture reveal">
+        <div class="v-num">01 / AI</div>
+        <div>
+          <h3 class="v-name">BOTRIC</h3>
+          <div class="v-role">Co-founder &amp; CEO</div>
+          <div class="v-tags">
+            <span class="v-tag">AI Agents</span>
+            <span class="v-tag">AI Search Optimization</span>
+            <span class="v-tag">AI Chat Agents</span>
+
+          </div>
+        </div>
+        <p class="v-desc">
+          AI discoverability and lead-conversion platform. Three pillars: <strong>Discovery</strong> (Generative Engine Optimization), <strong>Engagement</strong> (multi-bot chat agents), and <strong>Conversion</strong> (pre-sales agents). Built the V5 dashboard end-to-end — ~4,280 lines of React SaaS UI across site audits, knowledge management, email and pre-sales agents. Currently in fundraising with CTO Ashish Shetty.
+        </p>
+        <div class="v-meta">
+          <div class="v-meta-row"><span class="k">Founded</span><span>2025</span></div>
+          <div class="v-meta-row"><span class="k">Stage</span><span>Launched</span></div>
+          <div class="v-meta-row"><span class="k">Site</span><span>botric.ai</span></div>
+        </div>
+      </article>
+
+      <!-- BitChute -->
+      <article class="venture reveal">
+        <div class="v-num">03 / Platform</div>
+        <div>
+          <h3 class="v-name">BitChute</h3>
+          <div class="v-role">Strategic &amp; Product</div>
+          <div class="v-tags">
+            <span class="v-tag">Decentralized Video</span>
+            <span class="v-tag">Crypto Payments</span>
+            <span class="v-tag">Roadmap</span>
+            <span class="v-tag">Mobile</span>
+          </div>
+        </div>
+        <p class="v-desc">
+          Contributing to roadmap and technical decisions for the BitChute 2.x release cycle. Shaped a three-release plan spanning iOS and Android apps, crypto subscriptions, a new recommendation engine, and Power Comment. Positioned the platform as an independent home for creators — not a reactive alternative.
+        </p>
+        <div class="v-meta">
+          <div class="v-meta-row"><span class="k">Role</span><span>Tech Advisor</span></div>
+          <div class="v-meta-row"><span class="k">Cycle</span><span>2.0 → 2.2</span></div>
+          <div class="v-meta-row"><span class="k">Ships</span><span>Apr–Jun 2026</span></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="section" id="capabilities">
+    <div class="section-label reveal">Index 02 / Focus Areas</div>
+    <h2 class="section-title reveal">What I actually <span class="italic">do.</span></h2>
+    <p class="section-intro reveal">I'm a hands-on operator — equally comfortable in a fundraising deck, a Postgres schema, and a product roadmap. Below is where the hours go.</p>
+
+    <div class="capabilities-grid reveal">
+      <div class="cap">
+        <div class="cap-num">01</div>
+        <h3 class="cap-title">AI product <em>strategy</em></h3>
+        <p class="cap-desc">Building AI-native products from positioning through shipping. Agent architectures, GEO/discoverability, multi-model orchestration, and the messaging that sells it.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-num">02</div>
+        <h3 class="cap-title">Web3 &amp; <em>crypto rails</em></h3>
+        <p class="cap-desc">Designing payment and subscription flows that work on-chain. Crypto tipping, micropay, wallet integrations, and the regulatory edges that come with them.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-num">03</div>
+        <h3 class="cap-title">Technical <em>architecture</em></h3>
+        <p class="cap-desc">System design across Next.js, Node, Postgres, Redis, AWS. Encryption strategies, hybrid storage models, and compliance frameworks (CCPA, SOC 2).</p>
+      </div>
+      <div class="cap">
+        <div class="cap-num">04</div>
+        <h3 class="cap-title">Founding <em>teams</em></h3>
+        <p class="cap-desc">Recruiting, structuring, and operating distributed engineering and product teams across four time zones. Direct communication, async-default, ship-weekly.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-num">05</div>
+        <h3 class="cap-title">Security <em>audits</em></h3>
+        <p class="cap-desc">Reviewing HTTP security, API authentication, rate limiting, source-map exposure, and production debug surfaces. Deliverables in founder-readable language.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-num">06</div>
+        <h3 class="cap-title">Fundraising <em>materials</em></h3>
+        <p class="cap-desc">Pitch decks, investor outreach, and the honest self-critique that comes before them. Competitive landscapes, traction narratives, cold-email variants that actually open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <div class="marquee-item">Next.js 15</div>
+      <div class="marquee-item"><em>Claude API</em></div>
+      <div class="marquee-item">React</div>
+      <div class="marquee-item">Postgres</div>
+      <div class="marquee-item"><em>Web3</em></div>
+      <div class="marquee-item">AWS</div>
+      <div class="marquee-item"><em>Tailwind v4</em></div>
+      <div class="marquee-item">MongoDB</div>
+      <div class="marquee-item">Node</div>
+      <div class="marquee-item"><em>Redis</em></div>
+      <div class="marquee-item">TypeScript</div>
+      <!-- duplicate for seamless loop -->
+      <div class="marquee-item">Next.js 15</div>
+      <div class="marquee-item"><em>Claude API</em></div>
+      <div class="marquee-item">React</div>
+      <div class="marquee-item">Postgres</div>
+      <div class="marquee-item"><em>Web3</em></div>
+      <div class="marquee-item">AWS</div>
+      <div class="marquee-item">MongoDB</div>
+      <div class="marquee-item">Node</div>
+      <div class="marquee-item">TypeScript</div>
+    </div>
+  </div>
+
+  <!-- SELECTED WORK -->
+<!--  <section class="section" id="work">-->
+<!--    <div class="section-label reveal">Index 03 / Selected Work</div>-->
+<!--    <h2 class="section-title reveal">Recent <span class="italic">projects.</span></h2>-->
+<!--    <p class="section-intro reveal">Seven months of shipping. Selected from client work, product builds, and advisory engagements.</p>-->
+
+<!--    <div class="work-list">-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">001</span>-->
+<!--        <span class="w-title">Botric  <em>Dashboard</em></span>-->
+<!--        <span class="w-desc">React SaaS UI, ~4,280 lines. GEO tracking, site audits, knowledge management, multi-bot chat, pre-sales agent.</span>-->
+<!--        <span class="w-year">2026 · Build</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">002</span>-->
+<!--        <span class="w-title">BitChute 2.x <em>Roadmap</em></span>-->
+<!--        <span class="w-desc">Three-release cycle: iOS, Android, Micropay, crypto subscriptions, Recommendations V1–V3, Power Comment, BitSage.</span>-->
+<!--        <span class="w-year">2026 · Strategy</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">003</span>-->
+<!--        <span class="w-title">IOTRIC <em>Redesign</em></span>-->
+<!--        <span class="w-desc">Hybrid traditional + AI concierge site. Next.js 15, Tailwind v4, Framer Motion, Claude API. 20-step execution plan.</span>-->
+<!--        <span class="w-year">2026 · Build</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">004</span>-->
+<!--        <span class="w-title">Email Agent <em>Architecture</em></span>-->
+<!--        <span class="w-desc">Hybrid storage model, Gmail/Outlook on-demand fetch, AWS KMS, Redis caching. CCPA/SOC 2 compliance roadmap.</span>-->
+<!--        <span class="w-year">2026 · Architecture</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">005</span>-->
+<!--        <span class="w-title">Campaign <em>Website</em></span>-->
+<!--        <span class="w-desc">"The Decision Advantage" — complete Next.js 14 scaffold for a 2026 Florida congressional race. Full design system + content spec.</span>-->
+<!--        <span class="w-year">2026 · Build</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--      <a class="work-item reveal" href="#">-->
+<!--        <span class="w-num">006</span>-->
+<!--        <span class="w-title">thecitizen.io <em>Security Audit</em></span>-->
+<!--        <span class="w-desc">HTTP security, API auth, source map exposure, production debug logging. Two deliverables: technical + founder summary.</span>-->
+<!--        <span class="w-year">2025 · Audit</span>-->
+<!--        <span class="w-arrow">→</span>-->
+<!--      </a>-->
+<!--    </div>-->
+<!--  </section>-->
+
+  <!-- PRINCIPLES -->
+  <section class="section">
+    <div class="section-label reveal">Index 04 / Operating Principles</div>
+    <h2 class="section-title reveal">How I <span class="italic">work.</span></h2>
+
+    <div class="principles" style="margin-top: 60px;">
+      <div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 01</div>
+          <h3 class="principle-title">Hands-on, <em>not hands-off.</em></h3>
+          <p class="principle-desc">I still write the schema, review the PR, sharpen the copy, and sit in the investor meeting. Leverage comes from understanding the details, not escaping them.</p>
+        </div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 02</div>
+          <h3 class="principle-title">Position, <em>don't react.</em></h3>
+          <p class="principle-desc">A company isn't an alternative to another company. BitChute isn't a "Rumble alternative" — it's a home for creators. The framing you choose is the strategy you're running.</p>
+        </div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 03</div>
+          <h3 class="principle-title">Ship the <em>unpleasant</em> thing first.</h3>
+          <p class="principle-desc">The competitive slide nobody wants to write. The security finding that makes the founder uncomfortable. The pricing page that's actually honest. That's where leverage lives.</p>
+        </div>
+      </div>
+      <div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 04</div>
+          <h3 class="principle-title">Async-default, <em>global by design.</em></h3>
+          <p class="principle-desc">Running teams across India, US means writing things down, trusting people, and measuring output — not hours. It's not a perk; it's how work gets done at all.</p>
+        </div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 05</div>
+          <h3 class="principle-title">AI is <em>infrastructure,</em> not a feature.</h3>
+          <p class="principle-desc">If the AI is a toggle in settings, it's late. Botric is built around the assumption that LLMs are the primary surface buyers will use to discover software — and the website is rebuilt from that premise outward.</p>
+        </div>
+        <div class="principle-block reveal">
+          <div class="principle-num">§ 06</div>
+          <h3 class="principle-title">Speed <em>is</em> a feature.</h3>
+          <p class="principle-desc">Three-release roadmaps, weekly ships, 20-step execution plans. Ambiguity is the cost; precision about what's next is the unlock.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-label reveal">Index 05 / Contact</div>
+    <h2 class="contact-headline reveal">
+      Let's <em>build</em> something.
+    </h2>
+
+    <div class="contact-grid reveal">
+      <div class="contact-col">
+        <div class="label">Email</div>
+        <a href="mailto:ved@iotric.com">ved@iotric.com</a>
+        <a href="mailto:ved@botric.ai">ved@botric.ai</a>
+      </div>
+      <div class="contact-col">
+        <div class="label">Social</div>
+        <a href="https://www.linkedin.com/in/prakashved04/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://x.com/thevedp" target="_blank" rel="noopener">X / Twitter ↗</a>
+        <a href="https://github.com/prakashved04" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <div class="contact-col">
+        <div class="label">Ventures</div>
+        <a href="https://botric.ai" target="_blank" rel="noopener">botric.ai ↗</a>
+        <a href="https://iotric.com" target="_blank" rel="noopener">iotric.com ↗</a>
+      </div>
+      <div class="contact-col">
+        <div class="label">Offices</div>
+        <span class="val">Mumbai, IN</span>
+        <span class="val">Delaware, US</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Ved Prakash. All rights reserved.</span>
+    </div>
+  </section>
+
+</main>
+
+<script>
+  // Sticky nav background toggle
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    if (!el.classList.contains('in')) observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
